@@ -1,0 +1,17 @@
+{
+  "headers": [
+    {
+      "source": "/atmosphere.manifest",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/cache-manifest"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, must-revalidate"
+        }
+      ]
+    }
+  ]
+}
